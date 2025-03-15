@@ -4,7 +4,7 @@
 
 The **Check Balance** API allows users to inquire about the balance associated with a gift card.
 
-**Base URL:** `http://35.238.47.14/v3/checkBalance`
+**Base URL:** `https://bot.pc.am/v3/checkBalance`
 
 ## Endpoint
 
@@ -27,4 +27,4 @@ The **Check Balance** API allows users to inquire about the balance associated w
 ## Example
 
 ```http
-GET http://35.238.47.14/v3/checkBalance?token=XXXXXXXXXXX&number=4111111111111111&month=01&year=32&cvv=123&telegram_additional_note=AdditionalNode&cache_response_seconds=300&telegram_id_before_check=-1001400000000&telegram_id_after_check=-1001400000000
+GET https://bot.pc.am/v3/checkBalance?token=XXXXXXXXXXX&number=4111111111111111&month=01&year=32&cvv=123&telegram_additional_note=AdditionalNode&cache_response_seconds=300&telegram_id_before_check=-1001400000000&telegram_id_after_check=-1001400000000
